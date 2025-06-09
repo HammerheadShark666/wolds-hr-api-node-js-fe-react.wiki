@@ -43,11 +43,11 @@ The CI/CD process is:
 
 3. Merge pull request into the main branch.
 
-4. The merge to main triggers the ci/cd pipeline workflow to build and deploy the project to the Azure App Service **prod-app-swansong-admin-nextjs**. 
+4. The merge to main triggers the ci/cd pipeline workflow to build and deploy the project to the Azure static web app **azure-static-web-apps-mango-plant-076b11e1e.yml)*. 
 
 ### Code 
 
-The pipeline workflow file can be found at [swansong-fe-admin-nextjs](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/blob/main/.github/workflows/main_swansong-fe-admin-nextjs.yml)
+The pipeline workflow file can be found at [azure-static-web-apps-mango-plant-076b11e1e.yml]([azure-static-web-apps-mango-plant-076b11e1e.yml](https://github.com/HammerheadShark666/wolds-hr-fe-react/blob/main/.github/workflows/azure-static-web-apps-mango-plant-076b11e1e.yml))
 
 ### Completed Pipeline Workflow
  
