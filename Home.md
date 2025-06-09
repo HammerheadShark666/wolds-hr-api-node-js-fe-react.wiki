@@ -43,7 +43,7 @@ The CI/CD process is:
 
 3. Merge pull request into the main branch.
 
-4. The merge to main triggers the ci/cd pipeline workflow to build and deploy the project to the Azure static web app **azure-static-web-apps-mango-plant-076b11e1e.yml)*. 
+4. The merge to main triggers the ci/cd pipeline workflow to build and deploy the project to the Azure static web app **azure-static-web-apps-mango-plant-076b11e1e.yml**. 
 
 ### Code 
 
