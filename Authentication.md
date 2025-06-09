@@ -6,7 +6,7 @@ Users can login via the Login page.
  
 ### Code
 
-The code for login can be found at [Github Code](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/tree/main/app/(auth)/login)
+The code for login can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-fe-react/tree/main/src/features/authentication)
 
 
 
