@@ -50,5 +50,4 @@ The CI/CD process is:
 The pipeline workflow file can be found at [azure-static-web-apps-mango-plant-076b11e1e.yml]([azure-static-web-apps-mango-plant-076b11e1e.yml](https://github.com/HammerheadShark666/wolds-hr-fe-react/blob/main/.github/workflows/azure-static-web-apps-mango-plant-076b11e1e.yml))
 
 ### Completed Pipeline Workflow
- 
-<img src="https://github.com/user-attachments/assets/008a85f9-ce38-4032-9c8c-9c24a26380ab" width="700"/>
+<img src="https://github.com/user-attachments/assets/737e06ed-4a3f-427a-a2ae-0eae2aa826b0" width="700"/> 
