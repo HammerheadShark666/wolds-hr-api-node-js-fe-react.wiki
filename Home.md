@@ -1,0 +1,54 @@
+### Wolds Hr Front End (React.js)
+
+The Wolds Hr Front End site provides the front end to the Wolds Hr system, giving users the ability to manage human resources.
+
+The project is developed using the [React.js](https://react.dev/) library.  
+
+Other libraries used are: 
+ 
+[React-hook-form (form library)](https://react-hook-form.com/)           
+[React-redux (state container)](https://react-redux.js.org/)       
+[React-router-dom (routing)](https://reactrouter.com/)       
+[Axios (http client)](https://axios-http.com/)
+  
+The project is made up of the following areas:
+
+- [Authentication](./Authentication)
+- [Employees](./Employees)
+- [Login](./Login)
+- [Home](./Home-Page)
+- [Albums](./Albums)
+- [Artists](./Artists)
+- [Members](./Members)
+- [Look Ups](./Look-Ups) 
+- [Search](./Search) 
+
+### Api
+
+The project makes calls to the [Wolds-Hr API](https://github.com/HammerheadShark666/wolds-hr-api/wiki).
+
+### Hosting
+
+The Wolds Hr front end site is hosted on Azure, within a static web app. 
+ 
+Images are retrieved from Azure Storage Containers.
+
+### CI/CD 
+
+The CI/CD process is:
+
+1. Push local branch to remote branch.
+
+2. Create a pull request for the branch.
+
+3. Merge pull request into the main branch.
+
+4. The merge to main triggers the ci/cd pipeline workflow to build and deploy the project to the Azure App Service **prod-app-swansong-admin-nextjs**. 
+
+### Code 
+
+The pipeline workflow file can be found at [swansong-fe-admin-nextjs](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/blob/main/.github/workflows/main_swansong-fe-admin-nextjs.yml)
+
+### Completed Pipeline Workflow
+ 
+<img src="https://github.com/user-attachments/assets/008a85f9-ce38-4032-9c8c-9c24a26380ab" width="700"/>
