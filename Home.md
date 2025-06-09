@@ -14,14 +14,9 @@ Other libraries used are:
 The project is made up of the following areas:
 
 - [Authentication](./Authentication)
-- [Employees](./Employees)
-- [Login](./Login)
 - [Home](./Home-Page)
-- [Albums](./Albums)
-- [Artists](./Artists)
-- [Members](./Members)
-- [Look Ups](./Look-Ups) 
-- [Search](./Search) 
+- [Employees](./Employees)
+- [Employees (Import)](./Employees-Import) 
 
 ### Api
 
