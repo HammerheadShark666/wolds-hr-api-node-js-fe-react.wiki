@@ -5,13 +5,13 @@ The employees feature has the following functionality.
 
 Searching of employees by surname with paging of results.
 
-<img src="https://github.com/user-attachments/assets/4546d18d-b07f-4483-926a-91fac19ae85d" width="700"/>
+<img src="https://github.com/user-attachments/assets/50b91147-f621-40c7-85ad-16f90225c402" width="700"/> 
 
 ### Search by Department
 
 Searching of employees by department with paging of results.
 
-<img src="https://github.com/user-attachments/assets/df7bcaab-5ec9-4ffb-b19b-c21db4b9eb4f" width="700"/>
+<img src="https://github.com/user-attachments/assets/ef516ddb-5324-42ec-9d8b-3f3d208994a1" width="700"/> 
 
 ### Search by Department and Surname
 
