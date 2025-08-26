@@ -17,7 +17,7 @@ Searching of employees by department with paging of results.
 
 Searching of employees by surname and department with paging of results.
 
-<img src="https://github.com/user-attachments/assets/1712e1c5-876f-4ae4-8087-74d02cd12531" width="700"/>
+<img src="https://github.com/user-attachments/assets/f0ca300b-1b32-4a5d-90e9-849cc666aac9" width="700"/> 
 
 ### Add Employee
 
