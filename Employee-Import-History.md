@@ -20,3 +20,6 @@ They can then view the details of the import.
 
 <img width="900" src="https://github.com/user-attachments/assets/b305fb45-5180-4019-905d-d8b3204e4b21" />
 
+### Code
+
+The code for employee import can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/import-employee-history)
