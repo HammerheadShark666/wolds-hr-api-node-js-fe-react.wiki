@@ -22,4 +22,4 @@ They can then view the details of the import.
 
 ### Code
 
-The code for employee import can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/import-employee-history)
+The code for import employee history can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/import-employee-history)
