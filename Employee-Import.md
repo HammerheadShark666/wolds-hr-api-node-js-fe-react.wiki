@@ -3,6 +3,7 @@
 
 The employees import functionality allows users to import employees from csv (comma separated values) files.
 
+---
 **To import employees do the following:**
 
 Click on the Import Employees button.
