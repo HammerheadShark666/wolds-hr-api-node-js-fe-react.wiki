@@ -26,6 +26,8 @@ The project makes calls to the Express.js server api [wolds-hr-api-node-js API](
 ### Hosting
 
 The Wolds Hr front end site is hosted on Azure, within a static web app. 
+
+<img width="900" src="https://github.com/user-attachments/assets/4b7dbad0-5756-42a7-b774-1b6d4264ac87" />
  
 Images are retrieved from Azure Storage Containers.
 
