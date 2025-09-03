@@ -6,5 +6,5 @@ Users can login via the Login page.
 
 ### Code
 
-The code for login can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/authentication
+The code for login can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/authentication)
  
