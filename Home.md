@@ -17,7 +17,7 @@ The project is made up of the following areas:
 - [Home](./Home-Page)
 - [Employees](./Employees)
 - [Employees (Import)](./Employees-Import) 
-- [Employees (Import History)](./Employees-Import-History)
+- [Employees (Import History)](./Employee-Import-History)
 
 ### Api
 
