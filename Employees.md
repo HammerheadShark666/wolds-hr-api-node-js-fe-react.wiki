@@ -37,6 +37,7 @@ Deletion of an employee.
 
 <img width="900" src="https://github.com/user-attachments/assets/687b7e06-c9a0-4cb8-b9ea-0d3025948837" />
 
+---
 ### Code
 
 The code for employees can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/employee)
