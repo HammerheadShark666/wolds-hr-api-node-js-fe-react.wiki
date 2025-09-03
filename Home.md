@@ -20,7 +20,7 @@ The project is made up of the following areas:
 
 ### Api
 
-The project makes calls to the [wolds-hr-api-node-js API](https://github.com/HammerheadShark666/wolds-hr-api-node-js/wiki).
+The project makes calls to the Express.js server api [wolds-hr-api-node-js API](https://github.com/HammerheadShark666/wolds-hr-api-node-js/wiki).
 
 ### Hosting
 
