@@ -20,7 +20,7 @@ The project is made up of the following areas:
 
 ### Api
 
-The project makes calls to the [Wolds-Hr API](https://github.com/HammerheadShark666/wolds-hr-api/wiki).
+The project makes calls to the [wolds-hr-api-node-js API](https://github.com/HammerheadShark666/wolds-hr-api-node-js/wiki).
 
 ### Hosting
 
@@ -42,7 +42,7 @@ The CI/CD process is:
 
 ### Code 
 
-The pipeline workflow file can be found at [azure-static-web-apps-mango-plant-076b11e1e.yml]([azure-static-web-apps-mango-plant-076b11e1e.yml](https://github.com/HammerheadShark666/wolds-hr-fe-react/blob/main/.github/workflows/azure-static-web-apps-mango-plant-076b11e1e.yml))
+The pipeline workflow file can be found at [azure-static-web-apps-calm-wave-04d3d5f03.yml]([azure-static-web-apps-calm-wave-04d3d5f03.yml](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/blob/main/.github/workflows/azure-static-web-apps-calm-wave-04d3d5f03.yml))
 
 ### Completed Pipeline Workflow
 <img src="https://github.com/user-attachments/assets/737e06ed-4a3f-427a-a2ae-0eae2aa826b0" width="700"/> 
