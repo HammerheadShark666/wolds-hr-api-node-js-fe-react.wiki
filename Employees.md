@@ -5,37 +5,37 @@ The employees feature has the following functionality.
 
 Searching of employees by surname with paging of results.
 
-<img src="https://github.com/user-attachments/assets/50b91147-f621-40c7-85ad-16f90225c402" width="700"/> 
+<img width="900" src="https://github.com/user-attachments/assets/b7678156-156c-4fdc-a56f-b5e29fe7a4fe" /> 
 
 ### Search by Department
 
 Searching of employees by department with paging of results.
 
-<img src="https://github.com/user-attachments/assets/ef516ddb-5324-42ec-9d8b-3f3d208994a1" width="700"/> 
+<img width="900" src="https://github.com/user-attachments/assets/797890c3-812a-4f8b-b0ba-d9458603ec64" />
 
 ### Search by Department and Surname
 
 Searching of employees by surname and department with paging of results.
 
-<img src="https://github.com/user-attachments/assets/f0ca300b-1b32-4a5d-90e9-849cc666aac9" width="700"/> 
+<img width="900" src="https://github.com/user-attachments/assets/dafb6da9-22c3-45f4-80f8-6ebf4b9aeb3e" />
 
 ### Add Employee
 
 Adding of an employee.
 
-<img src="https://github.com/user-attachments/assets/49fd6ca5-9321-4617-adc3-cb4856efa32b" width="700"/>
+<img width="500" src="https://github.com/user-attachments/assets/5f671a3f-dea7-495c-a88d-1741007ca8fc" />
 
 ### Edit Employee
 
 Editing of an employee.
 
-<img src="https://github.com/user-attachments/assets/d199f3af-3c41-445a-b156-b13c613946f1" width="700"/>
+<img width="500" src="https://github.com/user-attachments/assets/25930832-fd2b-4d4d-84ef-c7f6997bcbce" />
 
 ### Delete Employee 
 
 Deletion of an employee.
 
-<img src="https://github.com/user-attachments/assets/0ba187c2-5992-4e60-a046-0829e90aee17" width="700"/>
+<img width="900" src="https://github.com/user-attachments/assets/687b7e06-c9a0-4cb8-b9ea-0d3025948837" />
 
 
 
