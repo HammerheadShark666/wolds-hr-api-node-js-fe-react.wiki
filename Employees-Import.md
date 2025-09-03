@@ -24,4 +24,4 @@ view of the import carried out.
 
 ### Code
 
-The code for login can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/import-employee)
+The code for import employees can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js-fe-react/tree/main/src/features/import-employee)
