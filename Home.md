@@ -31,6 +31,9 @@ The Wolds Hr front end site is hosted on Azure, within a static web app.
  
 Images are retrieved from Azure Storage Containers.
 
+<img width="900" src="https://github.com/user-attachments/assets/e1811e61-497d-47e1-b3c1-8a229614b32e" />
+
+
 ### CI/CD 
 
 The CI/CD process is:
