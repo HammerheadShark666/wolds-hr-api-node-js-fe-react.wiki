@@ -14,7 +14,7 @@ Other libraries used are:
 The project is made up of the following areas:
 
 - [Authentication](./Authentication)
-- [Home](./Home-Page)
+- [Home](./Home)
 - [Employees](./Employees)
 - [Employees (Import)](./Employee-Import) 
 - [Employees (Import History)](./Employee-Import-History)
